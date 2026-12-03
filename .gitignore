@@ -1,6 +1,7 @@
 node_modules/
 dist/
 .env
+.env.example/
 contracts/cache/
 contracts/artifacts/
 Notes.md
